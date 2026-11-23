@@ -31,6 +31,10 @@ DOMAIN-KEYWORD,sift,PROXY
 DOMAIN-SUFFIX,intercom.io,PROXY
 DOMAIN-SUFFIX,intercomcdn.com,PROXY
 DOMAIN,cdn.usefathom.com,PROXY
+DOMAIN-SUFFIX,claude.app,PROXY
+DOMAIN-SUFFIX,hcaptcha.com,PROXY
+DOMAIN-SUFFIX,withpersona.com,PROXY
+DOMAIN-SUFFIX,yoti.com,PROXY
 IP-CIDR,160.79.104.0/21,PROXY,no-resolve
 IP-CIDR6,2607:6bc0::/32,PROXY,no-resolve
 IP-ASN,399358,PROXY,no-resolve
