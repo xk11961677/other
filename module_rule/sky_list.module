@@ -6,9 +6,11 @@ DOMAIN-SUFFIX,yunat.com,DIRECT
 DOMAIN-SUFFIX,shuyun.com,DIRECT
 DOMAIN-SUFFIX,genmillscn.com,DIRECT
 DOMAIN-SUFFIX,bing.com,DIRECT
+DOMAIN-SUFFIX,aliwork.com,DIRECT
 DOMAIN-SUFFIX,openai.com,PROXY
 DOMAIN-SUFFIX,chatgpt.com,PROXY
 DOMAIN-SUFFIX,wd-purple.com,DIRECT
+DOMAIN-SUFFIX,aliyuncs.com,DIRECT
 DOMAIN,www.wd-gold.net,PROXY
 
 # Claude 相关域名
