@@ -5,15 +5,23 @@
 DOMAIN-SUFFIX,yunat.com,DIRECT
 DOMAIN-SUFFIX,shuyun.com,DIRECT
 DOMAIN-SUFFIX,genmillscn.com,DIRECT
-DOMAIN-SUFFIX,bing.com,DIRECT
 DOMAIN-SUFFIX,aliwork.com,DIRECT
-DOMAIN-SUFFIX,openai.com,PROXY
-DOMAIN-SUFFIX,chatgpt.com,PROXY
-DOMAIN-SUFFIX,wd-purple.com,DIRECT
+DOMAIN-SUFFIX,dingtalk.com,DIRECT
+DOMAIN-SUFFIX,aliyun.com,DIRECT
 DOMAIN-SUFFIX,aliyuncs.com,DIRECT
+DOMAIN-SUFFIX,doubao.com,DIRECT
+DOMAIN-SUFFIX,deepseek.com,DIRECT
+DOMAIN-SUFFIX,bing.com,DIRECT
+
+# 西部数据 相关域名
+DOMAIN,wd-purple.com,DIRECT
 DOMAIN,www.wd-gold.net,PROXY
 
-# Claude 相关域名
+# gpt 相关域名
+DOMAIN-SUFFIX,openai.com,PROXY
+DOMAIN-SUFFIX,chatgpt.com,PROXY
+
+# claude 相关域名
 DOMAIN-SUFFIX,anthropic.com,PROXY
 DOMAIN-SUFFIX,claude.ai,PROXY
 DOMAIN-SUFFIX,claude.com,PROXY
@@ -32,11 +40,29 @@ DOMAIN-KEYWORD,datadog,PROXY
 DOMAIN-KEYWORD,sift,PROXY
 DOMAIN-SUFFIX,intercom.io,PROXY
 DOMAIN-SUFFIX,intercomcdn.com,PROXY
-DOMAIN,cdn.usefathom.com,PROXY
+DOMAIN-SUFFIX,intercomassets.com,PROXY
+DOMAIN-SUFFIX,intercom-messenger.com,PROXY
+DOMAIN,r.stripe.com,PROXY
+DOMAIN,fcmtoken.googleapis.com,PROXY
+DOMAIN,challenges.cloudflare.com,PROXY
+DOMAIN-SUFFIX,usefathom.com,PROXY
 DOMAIN-SUFFIX,claude.app,PROXY
+DOMAIN-SUFFIX,claude.dev,PROXY
+DOMAIN-SUFFIX,claude.site,PROXY
+DOMAIN-SUFFIX,claudeacademy.com,PROXY
+DOMAIN-SUFFIX,claude.new,PROXY
+DOMAIN-SUFFIX,ant.dev,PROXY
+DOMAIN-SUFFIX,anthropic.team,PROXY
+DOMAIN-SUFFIX,antspace.dev,PROXY
+DOMAIN-SUFFIX,chatbotclaude.com,PROXY
+DOMAIN-SUFFIX,claudepages.dev,PROXY
+DOMAIN-SUFFIX,claudestudio.com,PROXY
 DOMAIN-SUFFIX,hcaptcha.com,PROXY
 DOMAIN-SUFFIX,withpersona.com,PROXY
 DOMAIN-SUFFIX,yoti.com,PROXY
+IP-CIDR,34.8.0.0/16,PROXY,no-resolve
+IP-CIDR,153.61.208.0/20,PROXY,no-resolve
+IP-CIDR,153.61.224.0/22,PROXY,no-resolve
 IP-CIDR,160.79.104.0/21,PROXY,no-resolve
 IP-CIDR6,2607:6bc0::/32,PROXY,no-resolve
 IP-ASN,399358,PROXY,no-resolve
